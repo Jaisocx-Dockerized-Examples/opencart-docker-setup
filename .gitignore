@@ -1,0 +1,9 @@
+/.DS_Store
+/**/.DS_Store
+/docker/jaisocx-http/logs
+/docker/jaisocx-http-prev/
+/docker/mysql/volumes/
+/docker/php/logs/
+/opencart/upload/image/cache/
+
+
